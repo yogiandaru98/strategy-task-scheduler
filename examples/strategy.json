@@ -1,0 +1,12 @@
+{
+  "users": {
+    "alice": {"daily_quota": 3},
+    "bob": {"daily_quota": 5}
+  },
+  "retry": {"attempts": 1, "backoff_seconds": 0.0},
+  "tasks": [
+    {"id": "alice-sync-x", "user": "alice", "time": "12:00", "action": "sync", "target": "/data/x"},
+    {"id": "bob-backup-y", "user": "bob", "time": "12:00", "action": "backup", "target": "/srv/y"},
+    {"id": "alice-delete-z", "user": "alice", "time": "12:00", "action": "delete", "target": "/tmp/z"}
+  ]
+}
